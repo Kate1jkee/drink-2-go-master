@@ -1,0 +1,18 @@
+.map__image {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  height: 420px;
+}
+
+@include tablet {
+  .map__image {
+    height: 480px;
+  }
+}
+
+@include desktop {
+  .map__image {
+    height: 540px;
+  }
+}

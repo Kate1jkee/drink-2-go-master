@@ -1,0 +1,44 @@
+.catalog {
+  background-color: $bg-lightest-grey;
+}
+
+.catalog__selector-wrapper {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  justify-content: space-between;
+  padding-left: 3px;
+}
+
+.catalog__selector-mark {
+  @include font-text-primary(16px, 150%, $base-black, 600);
+  width: 107px;
+  margin-right: 6px;
+}
+
+@include tablet {
+  .catalog__selector-wrapper {
+    padding-left: 0;
+    justify-content: end;
+    margin-bottom: 26px;
+  }
+
+  .catalog__selector-mark {
+    margin-right: 11px;
+  }
+}
+
+@include desktop {
+  .catalog {
+    width: 1011px;
+  }
+
+  .catalog__container {
+    padding: 0;
+  }
+
+  .catalog__selector-wrapper {
+    margin-bottom: 21px;
+  }
+}

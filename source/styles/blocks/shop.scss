@@ -1,0 +1,38 @@
+.shop {
+  padding: 20px 0;
+  width: 280px;
+  padding-bottom: 16px;
+}
+
+.shop__title {
+  @include font-text-primary(14px, 143%, $base-primary, 700);
+  letter-spacing: 0.02em;
+  margin-bottom: 17px;
+}
+
+.shop__item {
+  min-height: 32px;
+}
+
+.shop__item:not(:last-child) {
+  margin-bottom: 4px;
+}
+
+.shop__link {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+@include tablet {
+  .shop {
+    width: 223px;
+  }
+}
+
+@include desktop {
+  .shop {
+    width: 317px;
+    padding-bottom: 0;
+    padding-top: 18px;
+  }
+}

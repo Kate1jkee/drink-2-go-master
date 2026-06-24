@@ -1,0 +1,81 @@
+.contacts {
+  padding: 20px 0;
+  width: 280px;
+  padding-top: 20px;
+  padding-bottom: 21px;
+}
+
+.contacts__title {
+  @include font-text-primary(14px, 143%, $base-primary, 700);
+  letter-spacing: 0.02em;
+  margin-bottom: 20px;
+}
+
+.contacts__address {
+  @include font-text-primary(14px, 143%, $base-black);
+  position: relative;
+  margin-bottom: 16px;
+  padding-left: 19px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 0;
+
+    width: 13px;
+    height: 16px;
+
+    background-color: $base-primary;
+
+    mask-image: url("../../icons/menu-pin.svg");
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+  }
+}
+
+.contacts__link {
+  @include font-text-primary(14px, 143%, $base-black);
+  position: relative;
+  display: inline-block;
+  padding-left: 19px;
+
+  letter-spacing: normal;
+  text-decoration: none;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 0;
+
+    width: 13px;
+    height: 16px;
+
+    background-color: $base-primary;
+
+    mask-image: url("../../icons/menu-phone.svg");
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+  }
+}
+
+.contacts__link .link {
+  font-size: 14px;
+}
+
+@include tablet {
+  .contacts {
+    width: 223px;
+  }
+}
+
+@include desktop {
+  .contacts {
+    width: 317px;
+    padding-bottom: 0;
+    padding-top: 19px;
+  }
+}

@@ -1,0 +1,51 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.form__button-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 40px;
+}
+
+@include tablet {
+  .form {
+    flex-flow: row wrap;
+  }
+
+  .form__button-wrapper {
+    flex-direction: row;
+    margin: 0 auto;
+    padding-top: 9px;
+  }
+
+  .form__button:first-child {
+    width: 137px;
+  }
+
+  .form__button:last-child {
+    width: 120px;
+  }
+}
+
+@include desktop {
+  .form {
+    flex-direction: column;
+  }
+
+  .form__button {
+    height: 40px;
+  }
+
+  .form__button-wrapper .form__button:first-child {
+    @include font-text-primary(16px, 150%, $base-white);
+  }
+
+  .form__button:first-child,
+  .form__button:last-child {
+    width: 149px;
+  }
+}

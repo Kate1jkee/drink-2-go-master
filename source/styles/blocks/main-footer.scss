@@ -1,0 +1,53 @@
+.main-footer__container {
+  padding-top: 20px;
+}
+
+.main-footer__shop,
+.main-footer__media,
+.main-footer__contacts {
+  position: relative;
+}
+
+.main-footer__shop::after,
+.main-footer__media::after,
+.main-footer__contacts::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 100vw;
+  height: 1px;
+
+  background-color: $base-secondary;
+}
+
+.main-footer__wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+@include tablet {
+  .main-footer__wrapper {
+    flex-flow: row wrap;
+    gap: 30px;
+    row-gap: 0;
+  }
+
+  .main-footer__shop::after,
+  .main-footer__media::after,
+  .main-footer__contacts::after {
+    display: none;
+  }
+
+  .main-footer__container {
+    padding-top: 40px;
+  }
+}
+
+@include desktop {
+  .main-footer__container {
+    padding-top: 31px;
+  }
+}

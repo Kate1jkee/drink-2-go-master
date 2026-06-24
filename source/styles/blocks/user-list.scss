@@ -1,0 +1,141 @@
+.user-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 120px;
+}
+
+.user-list__link {
+  position: relative;
+  display: block;
+  width: 60px;
+  height: 60px;
+  padding: 22px;
+  text-decoration: none;
+
+  &::before {
+    height: 2px;
+    background: transparent;
+  }
+
+  &:active {
+    background: $base-secondary;
+  }
+
+  &--active {
+    color: $base-primary;
+
+    &::before {
+      background: $base-primary;
+    }
+  }
+}
+
+.user-list__link--login::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 16px;
+  height: 16px;
+
+  transform: translate(-50%, -50%);
+
+  background-color: $base-black;
+
+  mask-image: url("../../icons/menu-user.svg");
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+
+.user-list__link--cart::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 16px;
+  height: 16px;
+
+  transform: translate(-50%, -50%);
+
+  background-color: $base-black;
+
+  mask-image: url("../../icons/menu-cart.svg");
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+
+@include tablet {
+  .user-list__link {
+    width: 60px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@include desktop {
+  .user-list {
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    max-width: 300px;
+  }
+
+  .user-list__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: auto;
+    min-height: 80px;
+    padding: 32px 20px;
+  }
+
+  .user-list__link--login {
+    position: relative;
+    padding: 20px;
+  }
+
+  .user-list__link--cart {
+    position: relative;
+    padding: 20px;
+  }
+
+  .user-list__link--login::after {
+    content: "Войти";
+    text-transform: uppercase;
+    position: static;
+    transform: none;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  .user-list__link--cart::after {
+    content: "Корзина";
+    position: static;
+    transform: none;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  .user-list__link--cart::before {
+    position: static;
+    transform: none;
+    flex-shrink: 0;
+    background-color: currentColor;
+  }
+
+  .user-list__link--login::before {
+    position: static;
+    transform: none;
+    flex-shrink: 0;
+    background-color: currentColor;
+  }
+}

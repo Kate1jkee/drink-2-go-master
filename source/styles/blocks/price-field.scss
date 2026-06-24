@@ -1,0 +1,29 @@
+.price-field__inputs {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.price-field__title {
+  margin-bottom: 29px;
+}
+
+.price-field__divider {
+  display: block;
+  margin-top: 1px;
+  width: 8px;
+  height: 2px;
+  background: $base-grey;
+}
+
+@include tablet {
+  .price-field__inputs {
+    gap: 20px;
+  }
+}
+
+@include desktop {
+  .price-field__divider {
+    width: 10px;
+  }
+}

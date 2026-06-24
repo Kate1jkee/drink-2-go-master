@@ -1,0 +1,17 @@
+.control-group {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  width: 222px;
+}
+
+.control-group__title {
+  @include font-text-primary(16px, 150%, $base-black, 600);
+  margin-bottom: 20px;
+}
+
+.control-group__inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

@@ -1,0 +1,45 @@
+/* VENDOR */
+@import "../vendor/nouislider/nouislider.css";
+
+/* GLOBAL */
+@import "./common/normalize.scss";
+@import "./common/variables.scss";
+@import "./common/mixins.scss";
+@import "./common/fonts.scss";
+@import "./common/visually-hidden.scss";
+@import "./common/global.scss";
+@import "./common/container.scss";
+
+/* BLOCKS */
+@import "./blocks/link";
+@import "./blocks/advantages.scss";
+@import "./blocks/benefits-card.scss";
+@import "./blocks/benefits-list.scss";
+@import "./blocks/button.scss";
+@import "./blocks/catalog.scss";
+@import "./blocks/contacts.scss";
+@import "./blocks/developer-info.scss";
+@import "./blocks/filters.scss";
+@import "./blocks/logo.scss";
+@import "./blocks/main-footer.scss";
+@import "./blocks/main-header.scss";
+@import "./blocks/main-nav.scss";
+@import "./blocks/main.scss";
+@import "./blocks/map.scss";
+@import "./blocks/media.scss";
+@import "./blocks/page.scss";
+@import "./blocks/pagination.scss";
+@import "./blocks/price-slider.scss";
+@import "./blocks/product-card.scss";
+@import "./blocks/product-list.scss";
+@import "./blocks/shop.scss";
+@import "./blocks/slider.scss";
+@import "./blocks/social-list.scss";
+@import "./blocks/user-list.scss";
+@import "./blocks/control.scss";
+@import "./blocks/control-group.scss";
+@import "./blocks/price-field.scss";
+@import "./blocks/form.scss";
+@import "./blocks/catalog-group.scss";
+@import "./blocks/advertising-card.scss";
+@import "./blocks/main-footer-links.scss";

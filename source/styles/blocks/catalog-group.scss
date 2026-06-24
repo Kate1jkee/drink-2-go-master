@@ -1,0 +1,59 @@
+.catalog-group {
+  display: flex;
+  flex-direction: column;
+  background-color: $bg-lightest-grey;
+}
+
+.catalog-group__wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.catalog-group__mark {
+  @include font-text-primary(12px, 133%, $base-primary, 700);
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+  display: block;
+  text-align: center;
+  text-transform: uppercase;
+  padding-top: 51px;
+}
+
+.catalog-group__title {
+  @include font-text-primary(24px, 36px, $base-black, 700);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+@include tablet {
+  .catalog-group__mark {
+    padding-top: 80px;
+    margin-bottom: 5px;
+  }
+
+  .catalog-group__title {
+    font-size: 42px;
+    line-height: 152%;
+    margin-bottom: 21px;
+  }
+}
+
+@include desktop {
+  .catalog-group {
+    gap: 30px;
+    justify-content: center;
+  }
+
+  .catalog-group__wrapper {
+    flex-direction: row;
+  }
+
+  .catalog-group__container {
+    padding-top: 20px;
+    padding-bottom: 3px;
+  }
+
+  .catalog-group__title {
+    margin-bottom: 40px;
+  }
+}

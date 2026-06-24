@@ -1,0 +1,41 @@
+.media {
+  padding: 20px 0;
+  width: 280px;
+  padding-bottom: 16px;
+}
+
+.media__title {
+  @include font-text-primary(14px, 143%, $base-primary, 700);
+  margin-bottom: 17px;
+}
+
+.media__item:not(:last-child) {
+  margin-bottom: 4px;
+}
+
+.media__link {
+  color: $base-black;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.media__item {
+  min-height: 32px;
+}
+
+@include tablet {
+  .media {
+    width: 222px;
+  }
+}
+
+@include desktop {
+  .media {
+    width: 318px;
+    padding-bottom: 0;
+    padding-top: 18px;
+  }
+}

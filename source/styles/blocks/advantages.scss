@@ -1,0 +1,51 @@
+.advantages {
+  background-color: $base-white;
+}
+
+.advantages__container {
+  padding: 51px 20px 60px;
+}
+
+.advantages__mark {
+  @include font-text-primary(12px, 133%, $base-primary, 700);
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.advantages__title {
+  @include font-text-primary(24px, 150%, $base-black, 700);
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+@include tablet {
+  .advantages__container {
+    padding: 37px 30px 99px;
+  }
+
+  .advantages__title {
+    margin-bottom: 60px;
+    font-size: 42px;
+    line-height: 152%;
+  }
+
+  .advantages__mark {
+    margin-bottom: 5px;
+  }
+}
+
+@include desktop {
+  .advantages__container {
+    padding: 100px 40px 119px;
+  }
+
+  .advantages__title {
+    margin-bottom: 79px;
+  }
+
+  .advantages__mark {
+    margin-bottom: 5px;
+  }
+}

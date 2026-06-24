@@ -1,0 +1,119 @@
+.main-header {
+  background-color: $base-white;
+}
+
+.main-header__container {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-height: 60px;
+  margin: 0 auto;
+  padding-right: 0;
+}
+
+.main-header__actions {
+  display: flex;
+  align-items: flex-start;
+  min-height: 60px;
+}
+
+.main-header__logo {
+  min-height: 60px;
+}
+
+.main-header__nav {
+  min-height: 60px;
+}
+
+.main-header__toggle {
+  position: relative;
+  border: none;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: $base-white;
+  color: $base-black;
+
+  &:active {
+    background: $base-secondary;
+  }
+}
+
+.main-header__toggle::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 16px;
+  height: 16px;
+
+  transform: translate(-50%, -50%);
+
+  background-color: $base-black;
+
+  mask-image: url("../../icons/menu-burger.svg");
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+
+.main-header__toggle--open::before {
+  mask-image: url("../../icons/menu-esc.svg");
+}
+
+@include tablet {
+  .main-header__container {
+    min-height: 80px;
+    padding-right: 20px;
+  }
+
+  .main-header__logo {
+    min-height: 80px;
+    order: 1;
+  }
+
+  .main-header__toggle {
+    display: none;
+  }
+
+  .main-header__nav {
+    display: block;
+    margin-left: 67px;
+    order: 2;
+    min-height: 80px;
+  }
+
+  .main-header__actions {
+    margin-left: auto;
+    order: 3;
+    min-height: 80px;
+  }
+}
+
+@include desktop {
+  .main-header__container {
+    min-height: 80px;
+    max-width: 1440px;
+    padding: 0 40px;
+    margin: 0 auto;
+  }
+
+  .main-header__logo {
+    order: 1;
+    margin-right: 162px;
+  }
+
+  .main-header__nav {
+    order: 2;
+    margin-left: 0;
+  }
+
+  .main-header__actions {
+    order: 3;
+    margin-left: auto;
+  }
+}

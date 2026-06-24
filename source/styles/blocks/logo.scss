@@ -1,0 +1,36 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 0.8;
+  }
+
+  &:active {
+    opacity: 0.6;
+  }
+}
+
+.logo__text {
+  display: none;
+}
+
+@include desktop {
+  .logo__text {
+    display: inline-block;
+
+    @include font-text-primary(12px, 133%, $base-black);
+  }
+
+  .logo__text--footer {
+    font-size: 14px;
+    line-height: 143%;
+  }
+
+  .logo__image-wrapper {
+    height: 36px;
+  }
+}

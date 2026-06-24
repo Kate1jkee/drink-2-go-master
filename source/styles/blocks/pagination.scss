@@ -1,0 +1,80 @@
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  padding-bottom: 44px;
+}
+
+.pagination__link {
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 150%;
+}
+
+.pagination__link--current {
+  pointer-events: none;
+  color: $base-black;
+  background: transparent;
+}
+
+.pagination__button {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+}
+
+.pagination__button::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+
+  background-color: currentColor;
+
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+
+.pagination__button:first-child::before {
+  mask-image: url("../../icons/menu-pagination-back.svg");
+}
+
+.pagination__button:last-child::before {
+  mask-image: url("../../icons/menu-pagination-forward.svg");
+}
+
+.pagination__button-text {
+  display: none;
+}
+
+@include tablet {
+  .pagination {
+    justify-content: end;
+    gap: 20px;
+    padding-top: 70px;
+    padding-bottom: 90px;
+  }
+
+  .pagination__button {
+    width: auto;
+    padding: 8px 20px;
+  }
+
+  .pagination__button-text {
+    display: inline;
+  }
+
+  .pagination__button::before {
+    display: none;
+  }
+}
+
+@include desktop {
+  .pagination {
+    padding-top: 60px;
+    padding-bottom: 117px;
+  }
+}

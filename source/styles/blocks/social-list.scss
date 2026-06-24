@@ -1,0 +1,73 @@
+.social-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.social-list__item {
+  justify-content: center;
+  align-items: center;
+  min-width: 28px;
+  min-height: 22px;
+  display: flex;
+}
+
+.social-list__link {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  padding: 9px;
+  background: none;
+  border-radius: 4px;
+  color: $base-grey;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    background-color: currentColor;
+    transform: translate(-50%, -50%);
+
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: $base-primary;
+    background: $base-secondary;
+  }
+
+  &:active {
+    color: $base-primary;
+    background: $alt-primary-opacity-025;
+  }
+}
+
+.social-list__link--vk::before {
+  width: 20px;
+  height: 20px;
+  mask-image: url("../../images/vk.svg");
+}
+
+.social-list__link--pinterest::before {
+  width: 22px;
+  height: 22px;
+  mask-image: url("../../images/pinterest.svg");
+}
+
+.social-list__link--ok::before {
+  width: 20px;
+  height: 20px;
+  mask-image: url("../../images/ok.svg");
+}
+
+@include desktop {
+  .social-list {
+    margin-top: 40px;
+  }
+}
