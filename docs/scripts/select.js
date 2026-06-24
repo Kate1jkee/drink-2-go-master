@@ -1,0 +1,1 @@
+var e=document.querySelector(".control__select"),o=document.querySelector(".control__select-arrow");function t(){o.classList.toggle("control__select-arrow--open")}e.addEventListener("click",t);function c(){o.classList.remove("control__select-arrow--open")}e.addEventListener("blur",c);

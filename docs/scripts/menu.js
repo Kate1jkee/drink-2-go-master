@@ -1,0 +1,1 @@
+var e=document.querySelector(".main-header__toggle"),n=document.querySelector(".main-nav");function t(){n.classList.toggle("main-nav--open"),e.classList.toggle("main-header__toggle--open")}e.addEventListener("click",t);
